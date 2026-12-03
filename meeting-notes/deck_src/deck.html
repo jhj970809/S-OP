@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>대원포스 미팅 문의사항</title>
+<style>
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'NanumGothic','Nanum Gothic',sans-serif;color:#1f2933;background:#fff}
+.s{width:1920px;height:1080px;padding:56px 72px 48px;position:relative;page-break-after:always;overflow:hidden;display:flex;flex-direction:column}
+.s:last-child{page-break-after:auto}
+.top{display:flex;align-items:baseline;gap:20px;border-bottom:3px solid #3d5a80;padding-bottom:14px;margin-bottom:28px}
+.tag{background:#3d5a80;color:#fff;font-weight:800;font-size:26px;padding:6px 16px;border-radius:6px}
+h1{font-size:44px;margin:0;font-weight:800}
+.sub{font-size:24px;color:#52606d;margin-left:auto}
+.pg{position:absolute;bottom:22px;right:72px;font-size:18px;color:#9aa5b1}
+.foot{position:absolute;bottom:22px;left:72px;font-size:18px;color:#9aa5b1}
+.body{flex:1;display:flex;gap:40px;min-height:0}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:18px}
+.w45{flex:0 0 45%}.w40{flex:0 0 40%}.w35{flex:0 0 35%}
+ul{margin:0;padding-left:30px;font-size:27px;line-height:1.6}
+ul ul{font-size:24px;color:#3e4c59}
+li{margin:4px 0}
+b{color:#0b3d75}
+.red{color:#c62828;font-weight:800}
+.box{border:2px solid #d9e2ec;border-radius:12px;padding:20px 26px;background:#f8fafc}
+.box h3{margin:0 0 10px;font-size:28px;color:#3d5a80}
+.ask{background:#fff8e1;border:2px solid #f0b400}
+.ask h3{color:#8a6100}
+.shot{border:1px solid #bcccdc;border-radius:8px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.shot img{max-width:100%;max-height:100%;display:block}
+.cap{font-size:20px;color:#616e7c;margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:26px}
+th,td{border:1px solid #bcccdc;padding:16px 18px;text-align:left;vertical-align:top}
+th{background:#e4ecf5;font-weight:800}
+td.c{text-align:center}
+.yl{background:#fffbd6}
+.tree{font-size:28px;line-height:1.9}
+.tree .n{display:inline-block;padding:4px 14px;border-radius:6px;font-weight:700}
+.l1{background:#3d5a80;color:#fff}.l2a{background:#7a9a3a;color:#fff}.l2b{background:#d97706;color:#fff}.l3{background:#eef2f7;border:1px solid #bcccdc}
+.new{background:#fff3e0;border:2px dashed #d97706}
+.lv{font-size:18px;color:#7b8794;margin-left:8px}
+</style></head><body>
+
+<!-- 1. Flow -->
+<section class="s" style="padding:36px 48px 44px">
+  <div class="top" style="margin-bottom:16px"><span class="tag">00</span><h1>흐름도 — 노란 구간 POS 지원 여부 확인</h1><span class="sub">2026.12.03(목) 14:00 · 대원포스 미팅</span></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0"><img src="flow.png" style="max-width:100%;max-height:100%"></div>
+  <div style="font-size:24px;margin-top:10px"><span style="display:inline-block;width:22px;height:22px;border:3px solid #c00000;background:#fffbd6;vertical-align:-4px;margin-right:8px"></span><b>빨간 테두리 노란 구간(발주 시스템 · POS)</b>을 <b>POS 안에서 처리할 수 있는지</b> 확인 요청</div>
+  <div class="pg">1</div>
+</section>
+
+<!-- 2. Agenda -->
+<section class="s">
+  <div class="top"><span class="tag">목차</span><h1>오늘 확인할 내용</h1><span class="sub">파마스퀘어 · 대원포스</span></div>
+  <div class="body">
+    <div class="col w40">
+      <div class="box"><h3>미팅 순서</h3>
+        <ul><li>업무 범위·요구사항 설명 (흐름도)</li><li>자체 발주 툴 데모 시연</li><li>항목별 POS 지원 여부 문의</li><li>유료 시 <b>견적</b> 요청</li></ul></div>
+      <div class="box"><h3>배경</h3>
+        <ul style="font-size:24px"><li>가맹 사업 확장 준비 중</li><li>발주 방식 검토: 외부 시스템 / 자체 개발 / POS</li><li>외부 업체는 맞는 곳이 없어 <b>자체 발주 툴 데모</b> 제작</li><li>POS에서 어디까지 지원되는지 확인 필요</li></ul></div>
+    </div>
+    <div class="col">
+      <table>
+        <tr><th style="width:90px">No</th><th>문의 항목</th><th style="width:150px">참고 화면</th></tr>
+        <tr><td class="c">Q1</td><td><b>노란 구간 POS 지원 여부</b><br><span style="font-size:21px;color:#52606d">발주·충전금·승인·출고확정·정산 / 수발주 관리 메뉴의 브랜드 단위 발주</span></td><td>흐름도</td></tr>
+        <tr><td class="c">Q2</td><td><b>발주 툴 ↔ POS API 연동</b><br><span style="font-size:21px;color:#52606d">출고 완료 → POS 매장이동 등록</span></td><td>흐름도 ⑧</td></tr>
+        <tr><td class="c">Q3</td><td><b>매장 리스트 계층 재정립</b><br><span style="font-size:21px;color:#52606d">본사 › 직영/가맹 › 매장</span></td><td>매장 관리</td></tr>
+        <tr><td class="c">Q4</td><td><b>매장그룹 · 매장타입 기능 활성화</b><br><span style="font-size:21px;color:#52606d">직영/가맹 구분별 노출 권한 설정</span></td><td>매장 관리</td></tr>
+        <tr><td class="c">Q5</td><td><b>권한별 노출 컬럼 상세 설정</b><br><span style="font-size:21px;color:#52606d">타 지점 매출, 매입단가, 매입처, 이익률 비노출</span></td><td>매출현황 · 상품관리</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="pg">2</div>
+</section>
+
+<!-- 3. Q1 -->
+<section class="s">
+  <div class="top"><span class="tag">Q1</span><h1>노란 구간 — POS에서 처리 가능한가?</h1><span class="sub">흐름도 빨간 테두리 영역</span></div>
+  <div class="body">
+    <div class="col" style="flex:0 0 62%">
+      <table>
+        <tr><th style="width:240px">단계</th><th>필요 기능</th><th style="width:150px">POS 지원</th></tr>
+        <tr class="yl"><td>기준정보</td><td>상품명·바코드·점포 공급단가·판매여부, <b>본사 가용재고</b> 표시</td><td></td></tr>
+        <tr class="yl"><td>② 발주 승인 대기</td><td>주문번호 생성, 발주 수량·금액·희망배송일</td><td></td></tr>
+        <tr class="yl"><td>④ 충전금 확인</td><td><b>매장별 충전금(포인트)</b> 차감 · 반품 시 다시 넣기 · 부족 시 보류</td><td></td></tr>
+        <tr class="yl"><td>⑤ 발주 승인</td><td>공급조건 확인, 출고 요청 생성, <b>가용재고 차감</b></td><td></td></tr>
+        <tr class="yl"><td>⑦ 출고수량 확정</td><td>실출고 결과를 주문 라인별 반영, 부족·대체 사유 기록</td><td></td></tr>
+        <tr class="yl"><td>⑧ 매장이동 등록</td><td>발주 건 → 매장이동 전표, 매장 입고 확인 시 재고 반영</td><td></td></tr>
+        <tr class="yl"><td>⑩ 정산자료</td><td>입금·주문·출고·입고 대사, 거래명세서·세금계산서 발행 상태</td><td></td></tr>
+      </table>
+    </div>
+    <div class="col">
+      <div class="box ask"><h3>수발주 관리 메뉴로 대체 가능?</h3>
+        <ul style="font-size:24px"><li>현재 <b>매입처 단위</b> 발주 → 가맹점은 <b>브랜드 단위</b> 필요</li>
+        <li>필수 조건
+          <ul><li>충전금 차감 / 다시 넣기</li><li>가용재고 확인 후 발주</li></ul></li>
+        <li>가능하면 <b>비용·견적</b></li></ul></div>
+      <div class="box"><h3>우리 쪽 기본 방침</h3>
+        <ul style="font-size:24px"><li>POS에서 안 되는 기능은 <b>자체 발주 툴</b>로 처리</li><li>POS는 매장이동·재고·매출 중심</li></ul></div>
+    </div>
+  </div>
+  <div class="pg">3</div>
+</section>
+
+<!-- 4. Q2 -->
+<section class="s">
+  <div class="top"><span class="tag">Q2</span><h1>자체 발주 툴 ↔ POS API 연동</h1><span class="sub">흐름도 ⑧ POS 매장이동 등록</span></div>
+  <div class="body">
+    <div class="col">
+      <div class="box ask"><h3>문의</h3>
+        <ul><li>발주 툴의 <b>출고 완료 데이터</b>를 API로 보내면 POS <b>[매장 이동]</b>(입출고)으로 받을 수 있는가?</li>
+          <li>또는 POS가 발주 툴 데이터를 <b>PULL</b>하는 방식 가능 여부</li>
+          <li>API key 발급 방법, 받을 수 있는 데이터 항목·형식</li>
+          <li>호출 조건, <b>비용</b></li></ul></div>
+    </div>
+    <div class="col">
+      <div class="box"><h3>연동 후보 (흐름도 하단)</h3>
+        <ul><li>WMS → 발주 시스템: 상품 마스터 · 재고 조회 PULL</li><li>발주 시스템 → POS: ⑧ 매장이동 등록 PULL</li></ul></div>
+      <div class="box"><h3>참고</h3>
+        <ul><li>초기에는 <b>엑셀 업로드</b>로 운영 → API는 확인 후 확정</li><li>안 되더라도 <b>수기 입력으로 대체 가능</b> (매장 10개 수준까지)</li><li>급한 항목은 아님</li></ul></div>
+    </div>
+  </div>
+  <div class="pg">4</div>
+</section>
+
+<!-- 5. Q3 -->
+<section class="s">
+  <div class="top"><span class="tag">Q3</span><h1>매장 리스트 계층 재정립</h1><span class="sub">매장 관리 · 우하단 매장 선택 팝업</span></div>
+  <div class="body">
+    <div class="col w35">
+      <div style="display:flex;gap:20px;height:420px">
+        <div style="flex:1;display:flex;flex-direction:column"><div class="shot" style="flex:1"><img src="store_tree.png" style="width:100%"></div><div class="cap">매장 관리 › 매장리스트</div></div>
+        <div style="flex:1;display:flex;flex-direction:column"><div class="shot" style="flex:1"><img src="store_popup.png" style="width:100%"></div><div class="cap">우하단 매장명 클릭 시 팝업</div></div>
+      </div>
+      <div class="box"><h3>현재</h3><ul style="font-size:24px"><li>본사 아래에 매장이 한 단계로만 나열</li><li>직영 / 가맹 구분 없음</li></ul></div>
+    </div>
+    <div class="col">
+      <div class="box" style="background:#fff">
+        <h3>요청 구조 (예시)</h3>
+        <div class="tree">
+          <div><span class="n l1">파마스퀘어 본사</span><span class="lv">대분류</span></div>
+          <div style="padding-left:40px">├ <span class="n l2a">직영</span><span class="lv">중분류</span></div>
+          <div style="padding-left:80px">├ <span class="n l3">하남 1호점</span><span class="lv">소분류</span></div>
+          <div style="padding-left:80px">└ <span class="n l3">익스프레스구로점</span><span class="lv">소분류</span></div>
+          <div style="padding-left:40px">└ <span class="n l2b">가맹</span><span class="lv">중분류</span></div>
+          <div style="padding-left:80px">└ <span class="n l3 new">여수점 (예정)</span><span class="lv">소분류</span></div>
+        </div>
+      </div>
+      <div class="box ask"><h3>문의</h3>
+        <ul style="font-size:25px"><li>매장 리스트·매장 선택 팝업을 <b>대분류 › 중분류 › 소분류</b> 3단계로 바꿀 수 있는가?</li>
+          <li>가맹점은 <b>별도 사업자</b> — 본사는 가맹점 매출 조회 <b>가능</b>, 가맹점은 본사·타 매장 조회 <b>불가</b></li></ul></div>
+    </div>
+  </div>
+  <div class="pg">5</div>
+</section>
+
+<!-- 6. Q4 -->
+<section class="s">
+  <div class="top"><span class="tag">Q4</span><h1>매장그룹 · 매장타입 기능 활성화</h1><span class="sub">매장 관리 › 관리정보</span></div>
+  <div class="body">
+    <div class="col w45">
+      <div class="shot" style="height:360px"><img src="store_mgmt.png" style="width:100%"></div>
+      <div class="cap">하남 1호점 — 매장그룹: 직영 / 매장타입: 직영 / 관리매장: 파마스퀘어 본사</div>
+      <div class="box"><h3>현재</h3><ul style="font-size:24px"><li>값 선택·저장은 됨</li><li><b>어떤 기능·권한에 연결되는지 알 수 없음</b></li></ul></div>
+    </div>
+    <div class="col">
+      <div class="box ask"><h3>문의</h3>
+        <ul><li>매장그룹·매장타입은 <b>어디에 쓰이는 값</b>인가? (조회 조건, 권한, 리포트 등)</li>
+          <li>Q3 계층(직영/가맹)과 연결해 <b>구분별로 보이는 정보 권한</b>을 설정할 수 있는가?</li>
+          <li>예: 가맹 그룹 전체에 "매입단가·매입처·이익률 숨김" 일괄 적용</li></ul></div>
+      <div class="box"><h3>필요 이유</h3>
+        <ul style="font-size:24px"><li>가맹점이 늘면 매장마다 권한을 따로 설정하기 어려움</li><li>그룹 단위 권한 → 신규 가맹점은 그룹만 지정하면 끝</li></ul></div>
+    </div>
+  </div>
+  <div class="pg">6</div>
+</section>
+
+<!-- 7. Q5-1 -->
+<section class="s">
+  <div class="top"><span class="tag">Q5</span><h1>권한별 노출 컬럼 상세 설정 ① 타 지점 매출</h1><span class="sub">매출 관리 › 상품별 매출현황</span></div>
+  <div class="body" style="flex-direction:column;gap:18px">
+    <div class="shot" style="height:560px"><img src="sales.png" style="height:100%"></div>
+    <div style="display:flex;gap:30px">
+      <div class="box" style="flex:1"><h3>문제</h3>
+        <ul style="font-size:24px"><li><b>하남매장</b> 계정으로 <b>익스프레스구로점</b> 상품별 매출 상세 조회 가능 <span style="color:#7b8794">(화면 우하단 접속 정보 기준)</span></li>
+        <li>매장 관리자에게 <span class="red">이익금액 · 이익률</span> 노출</li></ul></div>
+      <div class="box ask" style="flex:1"><h3>문의</h3>
+        <ul style="font-size:24px"><li>매장 계정은 <b>본인 매장만</b> 조회되도록 제한 가능?</li><li>매출 화면에서 <b>이익 관련 컬럼만</b> 숨길 수 있는가?</li></ul></div>
+    </div>
+  </div>
+  <div class="pg">7</div>
+</section>
+
+<!-- 8. Q5-2 -->
+<section class="s">
+  <div class="top"><span class="tag">Q5</span><h1>권한별 노출 컬럼 상세 설정 ② 상품 원가 정보</h1><span class="sub">기초 관리 › 상품 관리 (하남 1호점 계정)</span></div>
+  <div class="body">
+    <div class="col" style="flex:0 0 56%">
+      <div class="shot" style="height:420px"><img src="product.png" style="width:100%"></div>
+      <div class="cap">상품 목록 — 주매입처 · 매입단가 · 이익률 노출</div>
+      <div class="box ask"><h3>문의</h3>
+        <ul style="font-size:24px"><li>메뉴 단위가 아니라 <b>컬럼(항목) 단위</b>로 숨길 수 있는가?</li>
+          <li>목록 · 상세 팝업 · 하위 탭 등 <b>모든 경로</b>에서 같이 막히는가?</li></ul></div>
+    </div>
+    <div class="col">
+      <div class="shot" style="height:640px"><img src="product_edit.png" style="height:100%"></div>
+      <div class="cap">상품 더블클릭 → 상품 편집 팝업: 주매입처 · 매입단가 · 이익률, 매입현황 · 판매현황 탭까지 접근 가능 (메뉴를 막아도 우회 노출)</div>
+    </div>
+  </div>
+  <div class="pg">8</div>
+</section>
+
+<!-- 9. Q5-3 -->
+<section class="s">
+  <div class="top"><span class="tag">Q5</span><h1>노출 제한 항목 정리</h1><span class="sub">직영 · 가맹 공통</span></div>
+  <div class="body">
+    <div class="col" style="flex:0 0 58%">
+      <table>
+        <tr><th style="width:230px">항목</th><th>노출 위치 (확인된 곳)</th><th style="width:280px">이유</th></tr>
+        <tr><td><b>매입단가</b></td><td>상품 관리 목록, 상품 편집 › 금액정보</td><td>원가 정보</td></tr>
+        <tr><td><b>주매입처</b></td><td>상품 관리 목록, 상품 편집 › 기본정보</td><td>가맹점의 업체 직거래 방지</td></tr>
+        <tr><td><b>이익률 · 이익금액</b></td><td>상품 관리, 상품 편집, 상품별 매출현황</td><td>원가 정보</td></tr>
+        <tr><td><b>타 매장 정보</b></td><td>매장 전환 후 매출현황·상품관리 조회</td><td>타 매장 매출 비공개</td></tr>
+        <tr><td><b>매입현황 탭</b></td><td>상품 편집 팝업 하위 탭</td><td>매입 이력 노출 가능</td></tr>
+      </table>
+      <div class="cap">※ 추가 우회 경로는 계속 조사 중</div>
+    </div>
+    <div class="col">
+      <div class="box ask" style="padding:30px"><h3>원칙</h3>
+        <div style="font-size:32px;line-height:1.5;font-weight:800;color:#8a6100">매장 계정은<br>"본인 매장 매출" 외<br>금액 정보는 보이지 않아야 함</div></div>
+      <div class="box"><h3>대신 보여줄 정보</h3><ul style="font-size:24px"><li>상품명 앞 <b>[브랜드]</b> — 주문 시 상품 구분용</li><li>판매단가, 본인 매장 재고·매출</li></ul></div>
+    </div>
+  </div>
+  <div class="pg">9</div>
+</section>
+
+<!-- 10. Result -->
+<section class="s">
+  <div class="top"><span class="tag">정리</span><h1>미팅 결과</h1><span class="sub">미팅 중 작성</span></div>
+  <table style="font-size:28px">
+    <tr><th style="width:520px">항목</th><th style="width:220px">가능 여부</th><th style="width:220px">비용</th><th>비고 / 일정</th></tr>
+    <tr><td>Q1. 노란 구간 POS 처리 · 브랜드 단위 발주</td><td></td><td></td><td></td></tr>
+    <tr><td>Q2. 발주 툴 ↔ POS API 연동</td><td></td><td></td><td></td></tr>
+    <tr><td>Q3. 매장 리스트 계층 재정립</td><td></td><td></td><td></td></tr>
+    <tr><td>Q4. 매장그룹·타입 권한 연결</td><td></td><td></td><td></td></tr>
+    <tr><td>Q5. 컬럼 단위 노출 제한</td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="pg">10</div>
+</section>
+</body></html>
